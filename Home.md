@@ -1,1 +1,1 @@
-Welcome to the proizpractick wiki!
+# Всем привет!
